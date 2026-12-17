@@ -1,0 +1,10 @@
+services:
+  demo:
+    build: .
+    container_name: kvstore-cache-demo
+    command: python run_all.py
+
+  tests:
+    build: .
+    container_name: kvstore-cache-tests
+    command: python -m unittest discover -s tests -v
